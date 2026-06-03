@@ -1,0 +1,212 @@
+:root{
+  --bg:#08111f;
+  --panel:#101d31;
+  --line:#2b8cff;
+  --text:#e7f1ff;
+  --muted:#8da8c8;
+  --green:#21d18a;
+  --yellow:#ffd166;
+  --red:#ff5c7a;
+  --purple:#9b8cff;
+  --cyan:#20d7ff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Microsoft YaHei","SimHei","Noto Sans CJK SC","Segoe UI",Arial,sans-serif;
+  color:var(--text);
+  background:radial-gradient(circle at top left,#17365e 0,#08111f 40%,#050914 100%);
+  overflow:hidden;
+}
+header{
+  height:64px;
+  padding:0 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid rgba(43,140,255,.32);
+  background:linear-gradient(90deg,rgba(15,38,68,.96),rgba(8,17,31,.85));
+}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{
+  width:38px;height:38px;border-radius:12px;
+  background:conic-gradient(from 180deg,var(--cyan),var(--line),var(--purple),var(--cyan));
+  box-shadow:0 0 22px rgba(32,215,255,.45);
+}
+.brand h1{margin:0;font-size:21px;font-weight:800;letter-spacing:1px}
+.brand span{font-size:13px;color:var(--muted)}
+.badge{
+  padding:8px 12px;border:1px solid rgba(32,215,255,.45);
+  border-radius:999px;color:#dff8ff;background:rgba(32,215,255,.08);
+  font-size:13px;
+}
+main{
+  height:calc(100vh - 64px);
+  padding:12px;
+  display:grid;
+  grid-template-columns:300px 1fr 330px;
+  gap:12px;
+}
+.panel{
+  background:linear-gradient(180deg,rgba(16,29,49,.96),rgba(9,18,33,.92));
+  border:1px solid rgba(43,140,255,.28);
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 14px 40px rgba(0,0,0,.32);
+}
+.panel-title{
+  padding:13px 16px;
+  font-size:16px;
+  font-weight:800;
+  border-bottom:1px solid rgba(43,140,255,.22);
+}
+.panel-content{padding:14px 16px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+button{
+  border:0;border-radius:12px;
+  padding:11px 12px;
+  font-weight:800;
+  cursor:pointer;
+  color:#eaf5ff;
+  background:linear-gradient(135deg,#1b76ff,#20d7ff);
+  box-shadow:0 8px 18px rgba(27,118,255,.25);
+}
+button.secondary{
+  background:rgba(43,140,255,.12);
+  border:1px solid rgba(43,140,255,.35);
+  box-shadow:none;
+  color:#c8dcff;
+}
+button.warn{background:linear-gradient(135deg,#ff9f1c,#ff5c7a)}
+.config{display:grid;gap:8px;margin-bottom:10px}
+.config label{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:8px;
+  font-size:12px;color:var(--muted);
+}
+input[type=range]{width:130px}
+select{
+  width:145px;
+  color:#eaf5ff;
+  background:rgba(43,140,255,.12);
+  border:1px solid rgba(43,140,255,.35);
+  border-radius:8px;
+  padding:5px 6px;
+}
+select option{background:#101d31;color:#eaf5ff}
+.manual-box{
+  margin:10px 0 12px;
+  padding:10px;
+  border:1px solid rgba(43,140,255,.18);
+  border-radius:14px;
+  background:rgba(255,255,255,.035);
+}
+.manual-title{font-size:12px;color:#b7d7ff;margin-bottom:6px;font-weight:800}
+textarea{
+  width:100%;height:88px;
+  resize:none;
+  padding:8px;
+  color:#dff2ff;
+  background:rgba(0,0,0,.25);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;
+  font-family:Consolas,Menlo,monospace;
+  font-size:11px;
+  outline:none;
+  margin-bottom:8px;
+}
+.stage{
+  padding:10px;
+  border-radius:12px;
+  background:rgba(155,140,255,.1);
+  border:1px solid rgba(155,140,255,.25);
+  color:#ded9ff;
+  font-size:13px;
+  line-height:1.6;
+}
+.tips{font-size:12px;color:var(--muted);line-height:1.7}
+.order{
+  display:grid;grid-template-columns:34px 1fr;
+  gap:10px;align-items:center;
+  margin:9px 0;
+  padding:10px;
+  border-radius:12px;
+  background:rgba(255,255,255,.045);
+  border:1px solid rgba(255,255,255,.08);
+}
+.order .num{
+  width:30px;height:30px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(43,140,255,.18);
+  color:#b7d7ff;font-weight:800;
+}
+.order.done{border-color:rgba(33,209,138,.55);background:rgba(33,209,138,.08)}
+.order.active{border-color:rgba(255,209,102,.75);background:rgba(255,209,102,.08)}
+.order h3{margin:0;font-size:14px}
+.order p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.order-list{max-height:calc(100vh - 520px);overflow:auto}
+.sim-wrap{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:0;
+  padding:12px;
+  background:linear-gradient(180deg,rgba(16,29,49,.62),rgba(9,18,33,.42));
+  border:1px solid rgba(43,140,255,.28);
+  border-radius:18px;
+}
+#canvas{
+  width:min(100%, calc(100vh - 92px));
+  height:auto;
+  aspect-ratio:1/1;
+  background:#07101e;
+  border-radius:16px;
+  border:1px solid rgba(43,140,255,.35);
+}
+.legend{
+  position:absolute;
+  left:24px;bottom:24px;
+  background:rgba(6,13,25,.76);
+  border:1px solid rgba(43,140,255,.25);
+  border-radius:12px;
+  padding:10px 12px;
+  display:grid;gap:5px;
+  font-size:12px;color:#cfe3ff;
+}
+.legend div{display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:4px;display:inline-block}
+.green{background:var(--green)}.blue{background:var(--line)}.yellow{background:var(--yellow)}.red{background:var(--red)}.purple{background:var(--purple)}
+.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.metric{
+  padding:12px;border-radius:14px;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+}
+.metric b{display:block;font-size:22px;color:#fff}
+.metric span{font-size:12px;color:var(--muted)}
+.progress{height:10px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden;margin:10px 0 2px}
+#progressBar{height:100%;width:0;background:linear-gradient(90deg,var(--line),var(--green));transition:.25s}
+.log{
+  height:320px;
+  overflow:auto;
+  background:rgba(0,0,0,.24);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:14px;
+  padding:10px;
+  font-size:12px;
+  line-height:1.65;
+  color:#c8dcff;
+}
+.log p{margin:0 0 7px}
+.tag{
+  display:inline-block;padding:2px 6px;
+  border-radius:999px;
+  background:rgba(32,215,255,.12);
+  color:#9debff;
+  border:1px solid rgba(32,215,255,.25);
+  margin-right:5px;
+}
+@media(max-width:1200px){
+  main{grid-template-columns:260px 1fr 280px}
+}
